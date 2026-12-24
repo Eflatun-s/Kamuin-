@@ -1,0 +1,6 @@
+{
+  "name": "Metro Qaçış",
+  "description": "Müxtəlif personajlar, mağaza, gündəlik tapşırıqlar və 4 oyun modu (Asan, Normal, Çətin, Kreativ) olan sonsuz metro qaçış oyunu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
